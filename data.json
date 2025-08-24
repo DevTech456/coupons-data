@@ -1,0 +1,33 @@
+{
+    "hotDeals": [
+      {
+        "id": 1,
+        "title": "50% OFF on Pizza",
+        "description": "Get 50% off on all medium pizzas at Domino's",
+        "link": "https://www.dominos.co.in",
+        "validTill": "2025-08-31"
+      },
+      {
+        "id": 2,
+        "title": "Flat ₹200 OFF on Myntra",
+        "description": "Flat ₹200 off on orders above ₹999",
+        "link": "https://www.myntra.com",
+        "validTill": "2025-09-05"
+      }
+    ],
+    "coupons": [
+      {
+        "id": 1,
+        "code": "PIZZA80",
+        "description": "Get ₹80 off on orders above ₹299",
+        "validTill": "2025-08-31"
+      },
+      {
+        "id": 2,
+        "code": "MYNTRA200",
+        "description": "Flat ₹200 off on Myntra orders above ₹999",
+        "validTill": "2025-09-10"
+      }
+    ]
+  }
+  
